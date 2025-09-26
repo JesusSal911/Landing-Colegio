@@ -1,0 +1,52 @@
+.services-section {
+  background-color: #fff;
+  padding: 5rem 2rem;
+}
+
+.services-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-direction: row-reverse;
+}
+
+.text-content {
+  flex: 1;
+  text-align: left;
+}
+
+.text-content h2 {
+  font-size: 3rem;
+  color: #333;
+  font-weight: bold;
+}
+
+.text-content p {
+  font-size: 1.2rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.image-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.image-content img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.guarantee-badge img {
+  width: 120px;
+  margin-top: 2rem;
+}
